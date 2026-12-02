@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Project Rabbit</title>
+<meta name="description" content="Tiro em terceira pessoa com parkour, para Windows e Android. Baixe grátis e jogue online com os amigos.">
+<meta property="og:title" content="Project Rabbit">
+<meta property="og:description" content="Corra. Atire. Sobreviva. Tiro em terceira pessoa com parkour, para Windows e Android.">
+<meta property="og:image" content="img/og.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,700;1,800;1,900&family=Barlow:wght@400;500;700&display=swap">
+<style>
+/* Um mundo só, o da arte do jogo: vermelho chapado, preto arroxeado e branco de osso; faixas inclinadas como os botões do menu. */
+:root {
+  --vermelho: #e8101c; --vermelho-escuro: #a30a13; --noite: #150b10; --noite-2: #22131a; --osso: #f3ecea; --cinza: #b9a7ab;
+  --titulo: "Barlow Condensed", "Arial Narrow", Impact, sans-serif; --texto: "Barlow", "Segoe UI", system-ui, sans-serif;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--noite); color: var(--osso); font: 400 1.0625rem/1.6 var(--texto); }
+img, video { max-width: 100%; display: block; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--osso); outline-offset: 3px; }
+.faixa { max-width: 70rem; margin-inline: auto; padding-inline: max(20px, env(safe-area-inset-left, 0px)) max(20px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3 { font-family: var(--titulo); font-style: italic; font-weight: 900; line-height: 1; margin: 0; text-transform: uppercase; text-wrap: balance; }
+h2 { font-size: clamp(2.2rem, 5vw, 3.4rem); }
+p { margin: 0; max-width: 62ch; }
+
+.capa { position: relative; background: var(--vermelho) url("img/capa.webp") right center / cover no-repeat; }
+.capa::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, var(--noite) 2%, rgb(21 11 16 / .55) 34%, transparent 62%); }
+.capa .faixa { position: relative; z-index: 1; display: flex; flex-direction: column; gap: 1.4rem; align-items: flex-start; padding-block: clamp(15rem, 38vw, 27rem) 3rem; }
+.capa h1 { font-size: clamp(3rem, 9vw, 6.4rem); text-shadow: 0 3px 0 rgb(0 0 0 / .45); }
+.capa p { font-size: 1.2rem; font-weight: 500; text-shadow: 0 1px 6px rgb(0 0 0 / .8); }
+.botoes { display: flex; flex-wrap: wrap; gap: .9rem; }
+.botao { display: inline-flex; flex-direction: column; padding: .8rem 1.9rem; font-family: var(--titulo); font-style: italic; font-weight: 800; font-size: 1.5rem; line-height: 1.1; text-transform: uppercase; text-decoration: none; color: #fff; background: var(--vermelho); clip-path: polygon(14px 0, 100% 0, calc(100% - 14px) 100%, 0 100%); transition: background .15s; }
+.botao small { font: 500 .82rem/1.4 var(--texto); text-transform: none; }
+.botao:hover { background: var(--vermelho-escuro); }
+.botao.claro { background: var(--osso); color: var(--noite); }
+.botao.claro:hover { background: #fff; }
+
+section { padding-block: clamp(3rem, 7vw, 5.5rem); }
+.dois { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: 2rem 3rem; align-items: center; }
+.dois > * { min-width: 0; }
+.pilha { display: flex; flex-direction: column; gap: 1.1rem; }
+.pilha p { color: var(--cinza); }
+figure { margin: 0; }
+figcaption { margin-top: .6rem; color: var(--cinza); font-size: .95rem; }
+.escura { background: var(--noite-2); }
+video { width: 100%; background: #000; }
+ul.modos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1.8rem 2.4rem; }
+ul.modos h3 { font-size: 1.7rem; margin-bottom: .35rem; color: #ff4b54; }
+ul.modos p { color: var(--cinza); }
+.vermelha { background: var(--vermelho-escuro); }
+.vermelha .pilha p, .vermelha li { color: #ffe3e1; }
+ol, ul.lista { margin: 0; padding-left: 1.3rem; display: grid; gap: .45rem; }
+.tabela { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 1rem; }
+td { padding: .55rem .8rem .55rem 0; border-bottom: 1px solid rgb(255 255 255 / .12); vertical-align: top; }
+td:first-child { font-weight: 700; white-space: nowrap; }
+footer { padding-block: 2.5rem; color: var(--cinza); font-size: .95rem; }
+footer .faixa { display: flex; flex-wrap: wrap; gap: .6rem 2rem; justify-content: space-between; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .botao { transition: none; } }
+</style>
+</head>
+<body>
+<header class="capa">
+  <div class="faixa">
+    <h1>Corra. Atire. Sobreviva.</h1>
+    <p>Project Rabbit é um jogo de tiro em terceira pessoa com parkour. Jogue sozinho contra bots ou online com os amigos, no PC e no celular.</p>
+    <div class="botoes">
+      <a class="botao" href="https://github.com/Athyrson007/project-rabbit/releases/latest/download/ProjectRabbit-Windows.zip">Baixar para Windows<small>versão 1.45 · 72 MB</small></a>
+      <a class="botao claro" href="https://github.com/Athyrson007/project-rabbit/releases/latest/download/ProjectRabbit-Android.apk">Baixar para Android<small>versão 1.45 · 70 MB</small></a>
+    </div>
+  </div>
+</header>
+
+<main>
+<section>
+  <div class="faixa dois">
+    <div class="pilha">
+      <h2>A parede também é caminho</h2>
+      <p>Corra pela lateral de um contêiner, salte para o próximo, escale até o telhado do galpão e caia atirando. O canteiro de obras foi feito para quem não fica no chão.</p>
+      <p>Deslize por dentro das manilhas, atravesse janelas e use a altura para surpreender.</p>
+    </div>
+    <figure><img src="img/parede.webp" width="1280" height="720" alt="O coelho corre na lateral de um contêiner laranja"></figure>
+  </div>
+</section>
+
+<section class="escura">
+  <div class="faixa pilha">
+    <h2>Trailer</h2>
+    <video controls preload="none" poster="img/mapa.webp" width="1280" height="720"><source src="trailer.mp4" type="video/mp4"></video>
+    <p>Gravado numa versão anterior: o mapa está mais limpo hoje.</p>
+  </div>
+</section>
+
+<section>
+  <div class="faixa pilha" style="gap:2rem">
+    <h2>Modos de jogo</h2>
+    <ul class="modos">
+      <li><h3>Mata-mata</h3><p>Cada um por si. Vence quem somar mais abates.</p></li>
+      <li><h3>Em equipe</h3><p>Azul contra vermelho, cada time com o seu galpão e a sua loja.</p></li>
+      <li><h3>Desarme de bomba</h3><p>Rodadas sem renascer: plante ou desarme nos pontos A e B.</p></li>
+      <li><h3>Contra bots</h3><p>Sozinho, em três dificuldades, sem precisar de internet.</p></li>
+      <li><h3>Treinamento</h3><p>Tutorial, estande de tiro e um percurso de parkour com tempo.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="escura">
+  <div class="faixa dois">
+    <figure><img src="img/mira.webp" width="1280" height="720" alt="O coelho mira com um fuzil no meio do canteiro"></figure>
+    <div class="pilha">
+      <h2>Doze armas, dois personagens</h2>
+      <p>Pistolas, submetralhadora, escopetas, fuzis e rifles de precisão, além de granada, fumaça, flash e molotov. Cada abate paga a próxima compra.</p>
+      <p>Jogue com o Coelho, em dez cores, ou com o Mercenário, em dez roupas.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="faixa dois">
+    <div class="pilha">
+      <h2>No celular, com a tela limpa</h2>
+      <p>Só os botões de que você precisa, com as armas embaixo no meio: toque na arma para pegá-la. Dá para mudar o lugar e o tamanho de cada botão nas opções.</p>
+    </div>
+    <figure><img src="img/celular.webp" width="1280" height="576" alt="Tela do jogo no celular, com joystick, botões e os quadros das armas"></figure>
+  </div>
+</section>
+
+<section class="vermelha" id="instalar">
+  <div class="faixa dois" style="align-items:start">
+    <div class="pilha">
+      <h2>Windows</h2>
+      <ol>
+        <li>Baixe o zip e extraia a pasta inteira.</li>
+        <li>Abra <strong>ProjectRabbit.exe</strong>.</li>
+        <li>O Windows pode avisar que não conhece o programa, porque ele não tem assinatura digital. Confira se o arquivo veio desta página antes de continuar.</li>
+      </ol>
+    </div>
+    <div class="pilha">
+      <h2>Android</h2>
+      <ol>
+        <li>Baixe o APK no celular. É preciso um aparelho de 64 bits.</li>
+        <li>Abra o arquivo e permita a instalação por esse navegador quando o Android pedir.</li>
+        <li>Para o jogo ficar mais leve, deixe a qualidade em <strong>Média</strong> nas opções.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="faixa dois" style="align-items:start">
+    <div class="pilha">
+      <h2>Como jogar online</h2>
+      <p>Todos precisam da mesma versão. No menu, abra <strong>Jogar</strong> e depois <strong>Online</strong>: a sala oficial aparece na lista quando o servidor está ligado. PC e celular entram na mesma sala, com até 8 pessoas.</p>
+      <div class="botoes" id="discord" hidden><a class="botao" href="{{DISCORD}}">Entrar no Discord</a></div>
+    </div>
+    <div class="tabela">
+      <table>
+        <tr><td>W A S D</td><td>Correr</td></tr>
+        <tr><td>Shift</td><td>Sprint</td></tr>
+        <tr><td>Espaço</td><td>Pular e escalar. Segure perto da parede para correr nela</td></tr>
+        <tr><td>C</td><td>Deslizar correndo</td></tr>
+        <tr><td>Botão direito</td><td>Mirar</td></tr>
+        <tr><td>Botão esquerdo</td><td>Atirar</td></tr>
+        <tr><td>B</td><td>Loja</td></tr>
+        <tr><td>Tab</td><td>Placar</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="faixa">
+    <span>Project Rabbit · projeto pessoal, gratuito</span>
+    <a href="https://github.com/Athyrson007/project-rabbit/releases">Todas as versões</a>
+  </div>
+</footer>
+<script>
+const convite = document.querySelector("#discord a").getAttribute("href");
+document.getElementById("discord").hidden = !convite.startsWith("https://discord.gg/");
+</script>
+</body>
+</html>
