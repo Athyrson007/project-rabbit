@@ -325,7 +325,7 @@ footer .faixa { display: flex; flex-wrap: wrap; gap: .6rem 2rem; justify-content
     </div>
     <div class="botoes">
       <button class="botao" type="button" id="compartilhar">Chamar os amigos</button>
-      <button class="botao claro" type="button" id="pix" hidden>Copiar chave Pix</button>
+      <a class="botao claro" href="pix.html">Apoiar com Pix</a>
       <a class="botao claro" id="doar" target="_blank" rel="noopener" hidden>Fazer uma doação</a>
     </div>
     <p class="aviso" id="apoio-aviso" aria-live="polite"></p>
@@ -342,8 +342,7 @@ footer .faixa { display: flex; flex-wrap: wrap; gap: .6rem 2rem; justify-content
 </footer>
 
 <script>
-/* ---- APOIO: preencha para os botões aparecerem (vazio = escondido) */
-const CHAVE_PIX = "927d4a39-ce91-464f-80ae-2672ae87bbb9";
+/* ---- APOIO: o Pix fica em pix.html; link de doação vazio = botão escondido */
 const LINK_DOACAO = "";
 
 const $ = id => document.getElementById(id);
@@ -438,7 +437,6 @@ $("compartilhar").onclick = async () => {
   if (navigator.share) { try { await navigator.share({ title: "Project Rabbit", text: "Bora jogar Project Rabbit? É grátis, no PC e no celular.", url }); } catch {} }
   else copiar(url, "Link copiado. É só colar na conversa.");
 };
-if (CHAVE_PIX) { $("pix").hidden = false; $("pix").onclick = () => copiar(CHAVE_PIX, "Chave Pix copiada. Obrigado!"); }
 if (LINK_DOACAO.startsWith("https://")) { $("doar").hidden = false; $("doar").href = LINK_DOACAO; }
 </script>
 </body>

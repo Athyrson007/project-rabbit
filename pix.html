@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Apoiar com Pix · Project Rabbit</title>
+<link rel="icon" href="img/icone.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,700;1,800;1,900&family=Barlow:wght@400;500;700&display=swap">
+<style>
+:root { --vermelho: #e8101c; --noite: #150b10; --osso: #f3ecea; --titulo: "Barlow Condensed", "Arial Narrow", Impact, sans-serif; color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: var(--noite); color: var(--osso); font: 400 1.0625rem/1.6 "Barlow", "Segoe UI", system-ui, sans-serif; padding: 24px max(20px, env(safe-area-inset-right, 0px)) 24px max(20px, env(safe-area-inset-left, 0px)); }
+main { width: min(560px, 100%); display: grid; gap: 1.2rem; justify-items: start; }
+img { width: 170px; height: auto; }
+h1 { margin: 0; font: italic 900 clamp(2.4rem, 9vw, 3.6rem)/.95 var(--titulo); text-transform: uppercase; }
+p { margin: 0; }
+.chave { width: 100%; background: rgb(255 255 255 / .08); padding: 1rem 1.2rem; font: 500 1rem/1.5 Consolas, "Courier New", monospace; overflow-wrap: anywhere; user-select: all; }
+.botoes { display: flex; flex-wrap: wrap; gap: .9rem; }
+.botao { border: 0; cursor: pointer; padding: .85rem 2rem; font: italic 800 1.5rem/1.1 var(--titulo); text-transform: uppercase; text-decoration: none; color: #fff; background: var(--vermelho); clip-path: polygon(14px 0, 100% 0, calc(100% - 14px) 100%, 0 100%); }
+.botao.claro { background: var(--osso); color: var(--noite); }
+.botao:hover { filter: brightness(1.12); }
+:focus-visible { outline: 3px solid var(--osso); outline-offset: 3px; }
+</style>
+</head>
+<body>
+<main>
+  <img src="img/logo.png" width="530" height="370" alt="Project Rabbit">
+  <h1>Obrigado por apoiar</h1>
+  <p>No app do seu banco, escolha Pix, cole a chave aleatória e ponha o valor que quiser.</p>
+  <div class="chave" id="chave">927d4a39-ce91-464f-80ae-2672ae87bbb9</div>
+  <div class="botoes">
+    <button class="botao" type="button" id="copiar">Copiar chave</button>
+    <a class="botao claro" href="./#apoiar">Voltar ao site</a>
+  </div>
+  <p id="aviso" aria-live="polite"></p>
+</main>
+<script>
+document.getElementById("copiar").onclick = async () => {
+  const chave = document.getElementById("chave"), aviso = document.getElementById("aviso");
+  try { await navigator.clipboard.writeText(chave.textContent.trim()); aviso.textContent = "Chave copiada. Confira o nome no banco antes de pagar."; }
+  catch { getSelection().selectAllChildren(chave); aviso.textContent = "Chave selecionada: copie com Ctrl+C ou tocando e segurando."; }
+};
+</script>
+</body>
+</html>
