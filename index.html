@@ -127,6 +127,16 @@ table { border-collapse: collapse; width: 100%; font-size: 1rem; }
 td { padding: .55rem .8rem .55rem 0; border-bottom: 1px solid rgb(255 255 255 / .12); vertical-align: top; }
 td:first-child { font-weight: 700; white-space: nowrap; }
 
+/* ---- novidades */
+.versao { border-top: 4px solid var(--vermelho); padding: 1rem 0 1.2rem; }
+.versao summary { cursor: pointer; display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem 1rem; list-style: none; }
+.versao summary::-webkit-details-marker { display: none; }
+.versao summary::after { content: "+"; margin-left: auto; font: italic 900 2rem/1 var(--titulo); color: #ff5a62; }
+.versao[open] summary::after { content: "–"; }
+.versao h3 { font-size: 2rem; }
+.versao time { color: var(--cinza); }
+.versao ul { margin: .8rem 0 0; padding-left: 1.2rem; display: grid; gap: .4rem; max-width: 70ch; }
+
 /* ---- comentários */
 .lista { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 1rem; margin-top: .6rem; }
 .recado { background: rgb(255 255 255 / .06); padding: 1.1rem 1.2rem; min-width: 0; overflow-wrap: anywhere; }
@@ -169,6 +179,7 @@ footer .faixa { display: flex; flex-wrap: wrap; gap: .6rem 2rem; justify-content
       <a href="#elenco">Personagens</a>
       <a href="#trailer">Trailer</a>
       <a href="#online">Online</a>
+      <a href="#novidades">Novidades</a>
       <a href="#comentarios">Comentários</a>
       <a href="#apoiar">Apoiar</a>
     </nav>
@@ -297,6 +308,38 @@ footer .faixa { display: flex; flex-wrap: wrap; gap: .6rem 2rem; justify-content
         <tr><td>Espaço</td><td>Pular, escalar e correr na parede</td><td><strong>B</strong></td><td>Loja</td></tr>
         <tr><td>C</td><td>Deslizar correndo</td><td><strong>Tab</strong></td><td>Placar</td></tr>
       </table>
+    </div>
+  </div>
+</section>
+
+<section id="novidades">
+  <div class="faixa pilha">
+    <h2>Novidades</h2>
+    <div>
+      <!-- versão nova: copie um <details>, ponha em cima e deixe "open" só no primeiro -->
+      <details class="versao" open>
+        <summary><h3>Versão 1.47</h3><time datetime="2026-12-02">2 de dezembro de 2026</time></summary>
+        <ul>
+          <li>Passos: corrigido o som que falhava em quem está longe ou fora da tela.</li>
+          <li>Andar agachado quase não faz barulho: só se ouve bem de perto.</li>
+          <li>O placar (Tab) mostra o ping de todos na sala.</li>
+          <li>O botão Criar sala agora fica na lista de salas.</li>
+        </ul>
+      </details>
+      <details class="versao">
+        <summary><h3>Versão 1.46</h3><time datetime="2026-12-02">2 de dezembro de 2026</time></summary>
+        <ul>
+          <li>Crie a sua sala na internet, com nome e senha. Ela aparece para todos, no PC e no celular, sem criar conta.</li>
+          <li>Menu novo, com o seu personagem em 3D.</li>
+          <li>Páginas próprias para jogar online, jogar contra bots e escolher o personagem.</li>
+        </ul>
+      </details>
+      <details class="versao">
+        <summary><h3>Versão 1.45</h3><time datetime="2026-12-02">2 de dezembro de 2026</time></summary>
+        <ul>
+          <li>Corrigido o tremor ao correr na parede no celular.</li>
+        </ul>
+      </details>
     </div>
   </div>
 </section>
