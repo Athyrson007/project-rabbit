@@ -8,7 +8,7 @@
    "titulo": "Gun Game, emotes e menu novo",
    "data": "2026-12-03",
    "versao": "1.50",
-   "texto": "",
+   "texto": "Corrigida: a primeira 1.50 fechava ao abrir. Se você baixou antes, baixe de novo e substitua a pasta antiga.",
    "itens": [
     "Modo novo: Gun Game. 5 abates com a arma da vez dão a próxima; vence quem completar todas.",
     "Emotes na roda (J), com uma dança que tem música, e finalização por trás (F) em quem estiver de costas.",
