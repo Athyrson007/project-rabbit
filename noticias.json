@@ -1,9 +1,23 @@
 {
- "versao": "1.52",
- "minima_online": "1.52",
- "resumo": "Gráfico Épico no PC, grama, tiro com clarão, traço e impacto novos e o Canteiro reorganizado.",
+ "versao": "1.53",
+ "minima_online": "1.53",
+ "resumo": "Mapa novo em rascunho: Terminal portuário. Lâmpadas nos interiores, grama mais baixa e tiro mais realista.",
  "baixar": "https://athyrson007.github.io/project-rabbit/#instalar",
  "noticias": [
+  {
+   "titulo": "Terminal portuário e lâmpadas",
+   "data": "2026-12-03",
+   "versao": "1.53",
+   "texto": "Baixe a 1.53 para jogar online: versões diferentes não entram na mesma sala.",
+   "itens": [
+    "Mapa novo em rascunho: Terminal portuário, com pátio de contêineres, armazém, cais com guindaste e passarelas até o convés do navio.",
+    "Lâmpadas acesas dentro dos galpões, do prédio e do esqueleto do Canteiro.",
+    "Grama mais baixa e mais junta, sem cobrir a vala.",
+    "Traço da bala mais fino e fumaça do tiro mais realista."
+   ],
+   "capa": "https://athyrson007.github.io/project-rabbit/img/epico-152.webp",
+   "link": ""
+  },
   {
    "titulo": "Gráfico Épico e tiro novo",
    "data": "2026-12-03",
