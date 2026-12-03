@@ -1,0 +1,88 @@
+{
+ "versao": "1.50",
+ "minima_online": "1.50",
+ "resumo": "Gun Game, emotes, menu novo e telas de carregamento.",
+ "baixar": "https://athyrson007.github.io/project-rabbit/#instalar",
+ "noticias": [
+  {
+   "titulo": "Gun Game, emotes e menu novo",
+   "data": "2026-12-03",
+   "versao": "1.50",
+   "texto": "",
+   "itens": [
+    "Modo novo: Gun Game. 5 abates com a arma da vez dão a próxima; vence quem completar todas.",
+    "Emotes na roda (J), com uma dança que tem música, e finalização por trás (F) em quem estiver de costas.",
+    "Menu novo: crie um grupo e jogue com até 3 amigos, escolha ONLINE, BOTS ou TREINO e veja as notícias no próprio jogo.",
+    "HUD nova, falas do personagem, tela de vitória com o seu desempenho e escolha de lado ao entrar em Equipes e Bomba.",
+    "Seis telas de carregamento animadas, que trocam a cada partida, e um ícone novo."
+   ],
+   "capa": "https://athyrson007.github.io/project-rabbit/img/a/galpao.webp",
+   "link": ""
+  },
+  {
+   "titulo": "Controle físico e gráficos no PC",
+   "data": "2026-12-02",
+   "versao": "1.49",
+   "texto": "",
+   "itens": [
+    "Controle físico: Xbox, PlayStation e genéricos, com botões que dá para trocar.",
+    "Gráficos no PC: perfis até o Ultra e o Personalizado, VSync, limite de FPS, tela sem bordas, campo de visão, sombras, anti-serrilhado e mais.",
+    "Quem criou a sala troca o nome e a senha com a partida rolando.",
+    "A lista mostra cadeado, estado da partida e salas cheias, e os avisos de erro ficaram mais claros."
+   ],
+   "capa": "https://athyrson007.github.io/project-rabbit/img/g/canteiro-1.webp",
+   "link": ""
+  },
+  {
+   "titulo": "Mapa novo: Arena",
+   "data": "2026-12-02",
+   "versao": "1.48",
+   "texto": "",
+   "itens": [
+    "Mapa novo: Arena. É o mapa de treinamento, agora para jogar online, com galpão, ponte, contêineres, torre de vigia e mais coberturas.",
+    "Na Arena, a loja abre em qualquer lugar, com os preços normais.",
+    "Escolha o mapa ao criar a sala ou jogar contra bots. A lista de salas mostra o mapa."
+   ],
+   "capa": "https://athyrson007.github.io/project-rabbit/img/g/arena.webp",
+   "link": ""
+  },
+  {
+   "titulo": "Passos, ping e salas",
+   "data": "2026-12-02",
+   "versao": "1.47",
+   "texto": "",
+   "itens": [
+    "Passos: corrigido o som que falhava em quem está longe ou fora da tela.",
+    "Andar agachado quase não faz barulho: só se ouve bem de perto.",
+    "O placar (Tab) mostra o ping de todos na sala.",
+    "O botão Criar sala agora fica na lista de salas."
+   ],
+   "capa": "https://athyrson007.github.io/project-rabbit/img/mira.webp",
+   "link": ""
+  },
+  {
+   "titulo": "Salas na internet e menu novo",
+   "data": "2026-12-02",
+   "versao": "1.46",
+   "texto": "",
+   "itens": [
+    "Crie a sua sala na internet, com nome e senha. Ela aparece para todos, no PC e no celular, sem criar conta.",
+    "Menu novo, com o seu personagem em 3D.",
+    "Páginas próprias para jogar online, jogar contra bots e escolher o personagem."
+   ],
+   "capa": "https://athyrson007.github.io/project-rabbit/img/menu-jogo.webp",
+   "link": ""
+  },
+  {
+   "titulo": "Correção do tremor no celular",
+   "data": "2026-12-02",
+   "versao": "1.45",
+   "texto": "",
+   "itens": [
+    "Corrigido o tremor ao correr na parede no celular."
+   ],
+   "capa": "https://athyrson007.github.io/project-rabbit/img/parede.webp",
+   "link": ""
+  }
+ ]
+}
