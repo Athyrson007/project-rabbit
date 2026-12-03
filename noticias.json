@@ -1,9 +1,24 @@
 {
- "versao": "1.50",
- "minima_online": "1.50",
- "resumo": "Gun Game, emotes, menu novo e telas de carregamento.",
+ "versao": "1.51",
+ "minima_online": "1.51",
+ "resumo": "Arsenal novo: 31 armas em 6 classes, loja nova e finalizações por todos os lados.",
  "baixar": "https://athyrson007.github.io/project-rabbit/#instalar",
  "noticias": [
+  {
+   "titulo": "Arsenal novo: 31 armas",
+   "data": "2026-12-03",
+   "versao": "1.51",
+   "texto": "Todas as armas foram trocadas. Baixe a 1.51 para jogar online: versões diferentes não entram na mesma sala.",
+   "itens": [
+    "31 armas novas em 6 classes: pistolas, SMG, escopetas, fuzis, DMR e snipers. Cada uma tem um diferencial, como a Five-seveN e a Magnum que atravessam colete e capacete, a Glock 18 e a M16 com rajada de 3 e a AS VAL silenciosa.",
+    "Loja nova, com abas por classe (troque com Q e E), as armas em 3D, barras de dano, cadência, precisão, alcance, controle e mobilidade, e quantos tiros cada uma leva para derrubar.",
+    "Empunhadura nova: pistolas firmes na palma, SMGs com as duas mãos (só a UZI com uma), coronha no ombro ao mirar e corrida estilo CoD com a SMG erguida.",
+    "Finalização sorteada entre os 4 lados, sem repetir, e corrigido o braço travado no peito quando o atacante estava com arma de duas mãos.",
+    "Ícone e tela de abertura novos e, em teste, um personagem novo: o Mascarado."
+   ],
+   "capa": "https://athyrson007.github.io/project-rabbit/img/loja-151.webp",
+   "link": ""
+  },
   {
    "titulo": "Gun Game, emotes e menu novo",
    "data": "2026-12-03",
