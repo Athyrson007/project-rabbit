@@ -1,9 +1,23 @@
 {
- "versao": "1.51",
- "minima_online": "1.51",
- "resumo": "Arsenal novo: 31 armas em 6 classes, loja nova e finalizações por todos os lados.",
+ "versao": "1.52",
+ "minima_online": "1.52",
+ "resumo": "Gráfico Épico no PC, grama, tiro com clarão, traço e impacto novos e o Canteiro reorganizado.",
  "baixar": "https://athyrson007.github.io/project-rabbit/#instalar",
  "noticias": [
+  {
+   "titulo": "Gráfico Épico e tiro novo",
+   "data": "2026-12-03",
+   "versao": "1.52",
+   "texto": "Baixe a 1.52 para jogar online: versões diferentes não entram na mesma sala.",
+   "itens": [
+    "Nova qualidade Épico no PC (Opções > Vídeo): luz que rebate nas paredes, neblina no fundo, céu novo, texturas com relevo e sujeira e grama balançando com o vento. O Ultra continua igual, um nível abaixo.",
+    "Tiro novo em todas as qualidades: clarão em estrela e fumaça no cano, traço da bala brilhante com rastro de fumaça, buraco de bala, poeira e lascas no concreto e faíscas no metal.",
+    "Canteiro de obras reorganizado: vala para atravessar escondido, pilha alta de contêineres na frente dos galpões, atalho por cima que cai no prédio e no esqueleto e ponte de manilha suspensa.",
+    "No modo Desarme, a defesa agora nasce no meio do mapa."
+   ],
+   "capa": "https://athyrson007.github.io/project-rabbit/img/epico-152.webp",
+   "link": ""
+  },
   {
    "titulo": "Arsenal novo: 31 armas",
    "data": "2026-12-03",
