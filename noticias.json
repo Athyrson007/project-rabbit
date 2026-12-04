@@ -1,9 +1,22 @@
 {
- "versao": "1.53",
- "minima_online": "1.53",
- "resumo": "Mapa novo em rascunho: Terminal portuário. Lâmpadas nos interiores, grama mais baixa e tiro mais realista.",
+ "versao": "1.54",
+ "minima_online": "1.54",
+ "resumo": "Emote novo: Fazer o L, com som. Voz do personagem mais jovem e sons extras aparecem mais.",
  "baixar": "https://athyrson007.github.io/project-rabbit/#instalar",
  "noticias": [
+  {
+   "titulo": "Fazer o L e voz mais jovem",
+   "data": "2026-12-03",
+   "versao": "1.54",
+   "texto": "Baixe a 1.54 para jogar online: versões diferentes não entram na mesma sala.",
+   "itens": [
+    "Emote novo: Fazer o L, com som próprio. Ele substitui o dedo do meio na roda de emotes (J).",
+    "Voz do personagem mais jovem, sem cara de desenho.",
+    "Sons extras do personagem aparecem cerca de 50% mais vezes."
+   ],
+   "capa": "https://athyrson007.github.io/project-rabbit/img/epico-152.webp",
+   "link": ""
+  },
   {
    "titulo": "Terminal portuário e lâmpadas",
    "data": "2026-12-03",
