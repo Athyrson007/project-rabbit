@@ -1,9 +1,24 @@
 {
- "versao": "1.54",
- "minima_online": "1.54",
- "resumo": "Emote novo: Fazer o L, com som. Voz do personagem mais jovem e sons extras aparecem mais.",
+ "versao": "1.55",
+ "minima_online": "1.55",
+ "resumo": "Vozes novas do personagem, gravadas do zero, e várias correções de movimento, finalização e Gun Game.",
  "baixar": "https://athyrson007.github.io/project-rabbit/#instalar",
  "noticias": [
+  {
+   "titulo": "Vozes novas e correções",
+   "data": "2026-12-04",
+   "versao": "1.55",
+   "texto": "Baixe a 1.55 para jogar online: versões diferentes não entram na mesma sala.",
+   "itens": [
+    "Todas as falas do personagem foram regravadas: mais de 130 áudios novos no abate, tiro na cabeça, granada, recarga, vitória, morte e finalização.",
+    "Fala nova quando você toma tiro de alguém que não está vendo.",
+    "A voz de quem morre agora só se ouve de perto: mais alta colado, mais baixa de longe.",
+    "Gun Game: 3 abates por arma, e morrer no golpe ou na finalização tira 1 abate.",
+    "Correções: corpo entrando no chão no deslize, personagem andando sozinho depois de pular obstáculo baixo, finalização atravessando parede e o quique na parede."
+   ],
+   "capa": "https://athyrson007.github.io/project-rabbit/img/epico-152.webp",
+   "link": ""
+  },
   {
    "titulo": "Fazer o L e voz mais jovem",
    "data": "2026-12-03",
