@@ -1,9 +1,22 @@
 {
- "versao": "1.56",
- "minima_online": "1.56",
- "resumo": "Ranking de teste no fim de cada partida, Gun Game com as 31 armas e correção do jogo fechando quando alguém morria.",
+ "versao": "1.57",
+ "minima_online": "1.57",
+ "resumo": "Ranking agora tira pontos de quem perde e dá para cair de rank.",
  "baixar": "https://athyrson007.github.io/project-rabbit/#instalar",
  "noticias": [
+  {
+   "titulo": "Ranking: perder pontos e cair de rank",
+   "data": "2026-12-04",
+   "versao": "1.57",
+   "texto": "Baixe a 1.57 para jogar online: versões diferentes não entram na mesma sala.",
+   "itens": [
+    "Agora quem perde perde pontos: o último lugar perde 20 e a derrota do time perde 18. Jogar bem (abates e tiros na cabeça) diminui a perda.",
+    "Dá para cair de rank: a barra desce, o emblema treme e aparece CAIU DE RANK, com som próprio.",
+    "1º, 2º e 3º continuam ganhando: 30, 20 e 12 pontos, mais o desempenho."
+   ],
+   "capa": "https://athyrson007.github.io/project-rabbit/img/epico-152.webp",
+   "link": ""
+  },
   {
    "titulo": "Ranking e Gun Game completo",
    "data": "2026-12-04",
