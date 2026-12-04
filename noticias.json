@@ -1,9 +1,24 @@
 {
- "versao": "1.55",
- "minima_online": "1.55",
- "resumo": "Vozes novas do personagem, gravadas do zero, e várias correções de movimento, finalização e Gun Game.",
+ "versao": "1.56",
+ "minima_online": "1.56",
+ "resumo": "Ranking de teste no fim de cada partida, Gun Game com as 31 armas e correção do jogo fechando quando alguém morria.",
  "baixar": "https://athyrson007.github.io/project-rabbit/#instalar",
  "noticias": [
+  {
+   "titulo": "Ranking e Gun Game completo",
+   "data": "2026-12-04",
+   "versao": "1.56",
+   "texto": "Baixe a 1.56 para jogar online: versões diferentes não entram na mesma sala. Se a 1.55 fechava sozinha, esta corrige.",
+   "itens": [
+    "Ranking (teste): no fim de cada partida você ganha pontos pela colocação e pelo desempenho, com barra enchendo, som e emblema. São 8 ranks de Ferro a Lenda, com 3 divisões cada. Os pontos ficam só no seu aparelho.",
+    "Gun Game agora passa pelas 31 armas, com 2 abates em cada uma.",
+    "Corrigido: o jogo fechava sozinho quando alguém morria (1.55).",
+    "Na finalização, a voz de morte não toca mais por cima das falas da finalização.",
+    "Falas longas cortadas e algumas aceleradas."
+   ],
+   "capa": "https://athyrson007.github.io/project-rabbit/img/epico-152.webp",
+   "link": ""
+  },
   {
    "titulo": "Vozes novas e correções",
    "data": "2026-12-04",
