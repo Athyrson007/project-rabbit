@@ -1,9 +1,24 @@
 {
- "versao": "1.58",
- "minima_online": "1.58",
- "resumo": "Atualização dentro do jogo, bandagem e compra andando no desarme, votação de mapa e sangue nos acertos.",
+ "versao": "1.59",
+ "minima_online": "1.59",
+ "resumo": "Menu novo em 3D, replay das partidas, os 4 mapas remodelados, mapa tático no M e bomba C4.",
  "baixar": "https://athyrson007.github.io/project-rabbit/#instalar",
  "noticias": [
+  {
+   "titulo": "1.59: menu novo, replay e mapas remodelados",
+   "data": "2026-12-08",
+   "versao": "1.59",
+   "texto": "No Windows, atualize pelo botão ATUALIZAR no próprio jogo (ou baixe pelo site). Versões diferentes não entram na mesma sala.",
+   "itens": [
+    "Menu todo novo em 3D: cada aba leva a câmera para um canto do canteiro, com fotos dos mapas, retratos dos personagens e desenho de cada emote. Pausa e tela de fim de partida também foram refeitas.",
+    "Replay: toda partida fica gravada. Na aba REPLAYS dá para assistir pelos olhos de qualquer jogador ou com câmera livre, em câmera lenta ou acelerado.",
+    "Canteiro, Prédio em demolição, Terminal portuário e Refinaria remodelados, com céu de nuvens, grama nova e interiores mais claros. O Terminal ganhou um segundo navio.",
+    "Mapa tático na tecla M, bomba C4 no lugar da TNT e bomba com 45 segundos.",
+    "Refinaria com corredores (o caminho até os sítios ficou menos direto) e corpo caindo mais natural ao morrer."
+   ],
+   "capa": "https://athyrson007.github.io/project-rabbit/img/menu-159.webp",
+   "link": ""
+  },
   {
    "titulo": "1.58: atualiza dentro do jogo, bandagem e votação de mapa",
    "data": "2026-12-08",
@@ -201,11 +216,11 @@
   }
  ],
  "windows": {
-  "url": "https://github.com/Athyrson007/project-rabbit/raw/downloads/ProjectRabbit-Windows.zip",
-  "sha256": "e98e8dce8f07a16d3c47c518088e34f2f813eb4bc02bedb0a1e7f90caaa8eecc",
-  "tamanho": 97090906
+  "url": "https://github.com/Athyrson007/project-rabbit/releases/download/v1.59/ProjectRabbit-Windows.zip",
+  "sha256": "9c6bf35fc96bd55579379fe7cc5eeea9acad494aed40598bd77cbc0e542bed4a",
+  "tamanho": 156866887
  },
  "android": {
-  "url": "https://github.com/Athyrson007/project-rabbit/raw/downloads/ProjectRabbit-Android.apk"
+  "url": "https://github.com/Athyrson007/project-rabbit/releases/download/v1.59/ProjectRabbit-Android.apk"
  }
 }
