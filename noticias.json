@@ -1,9 +1,26 @@
 {
- "versao": "1.60",
- "minima_online": "1.60",
- "resumo": "Arena virou um quarto de brinquedos para parkour, desarme mais justo e medição de desempenho escondida.",
+ "versao": "1.61",
+ "minima_online": "1.61",
+ "resumo": "Modo time por rodadas com caído e reanimar, skins de arma com missões e o novo modo Cenoura.",
  "baixar": "https://athyrson007.github.io/project-rabbit/#instalar",
  "noticias": [
+  {
+   "titulo": "1.61: Modo time com caído e reanimar",
+   "data": "2026-12-08",
+   "versao": "1.61",
+   "texto": "No Windows, atualize pelo botão ATUALIZAR no próprio jogo (ou baixe pelo site). Versões diferentes não entram na mesma sala.",
+   "itens": [
+    "Modo time agora é por rodadas, sem renascer: compre na base e vence quem ganhar 4 rodadas.",
+    "No modo time e no Desarme, quem leva o tiro final cai de quatro e pode engatinhar. Um colega segura E por 5 s para reanimar, com uma barra mostrando o tempo. Se o time inteiro cair, perde a rodada. A arma da mão fica no chão.",
+    "Skins de arma Verde, Azul e Vermelha, liberadas por missões de cada arma (abates, tiros na cabeça, abates pulando). Veja em ARMAS, embaixo do seu nome no menu; todos veem a sua skin.",
+    "Seu rank aparece no topo do menu.",
+    "Modo novo CENOURA: pegue a cenoura e fuja; quem está com ela corre mais, mas não atira.",
+    "Bots agora sobem, descem e pulam pelos atalhos de parkour dos mapas.",
+    "Anti-trapaça: o host confere velocidade, munição e tiro na cabeça sem linha de visão."
+   ],
+   "capa": "https://athyrson007.github.io/project-rabbit/img/modo-time-161.webp",
+   "link": ""
+  },
   {
    "titulo": "1.60: Arena de brinquedo para parkour",
    "data": "2026-12-08",
@@ -231,11 +248,11 @@
   }
  ],
  "windows": {
-  "url": "https://github.com/Athyrson007/project-rabbit/releases/download/v1.60/ProjectRabbit-Windows.zip",
-  "sha256": "c5290195ec93b3aef0b3673d05536dde2fcfc712932d311634bada42c38a5ab6",
-  "tamanho": 156884632
+  "url": "https://github.com/Athyrson007/project-rabbit/releases/download/v1.61/ProjectRabbit-Windows.zip",
+  "sha256": "7314c3ae83c6e93859a04dce9484a2345787fbfff3bd6be19d9a441d21ad2848",
+  "tamanho": 156926286
  },
  "android": {
-  "url": "https://github.com/Athyrson007/project-rabbit/releases/download/v1.60/ProjectRabbit-Android.apk"
+  "url": "https://github.com/Athyrson007/project-rabbit/releases/download/v1.61/ProjectRabbit-Android.apk"
  }
 }
