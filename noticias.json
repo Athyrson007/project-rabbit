@@ -1,9 +1,25 @@
 {
- "versao": "1.61",
- "minima_online": "1.61",
- "resumo": "Modo time por rodadas com caído e reanimar, skins de arma com missões e o novo modo Cenoura.",
+ "versao": "1.62",
+ "minima_online": "1.62",
+ "resumo": "Visual estilizado com ferrugem e poças, filtros de cor, aba Loadout e tecla com várias funções.",
  "baixar": "https://athyrson007.github.io/project-rabbit/#instalar",
  "noticias": [
+  {
+   "titulo": "1.62: Visual estilizado, filtros e Loadout",
+   "data": "2026-12-08",
+   "versao": "1.62",
+   "texto": "No Windows, atualize pelo botão ATUALIZAR no próprio jogo (ou baixe pelo site). Versões diferentes não entram na mesma sala.",
+   "itens": [
+    "Cenário Épico refeito: visual colorido e estilizado, sombras claras e sem névoa pesada; containers e chapas com ferrugem e tinta lascada, poças d'água que refletem o céu e partículas no ar.",
+    "Filtro de cor em Opções › Gráficos: Normal, Vívido, Denso, Realista e Frio.",
+    "Aba LOADOUT: escolha a arma, gire em 3D, troque a skin e veja os encaixes de acessório (boca, mira, pente, coronha e empunhadura), que chegam em breve.",
+    "As novidades agora passam num quadro no canto da tela inicial; clique para ver tudo.",
+    "Teclas com várias funções: escolha o que acontece ao segurar e ao apertar duas vezes. O Agachar já vem assim: apertar agacha, segurar desliza, duas vezes rola. Vale também no controle.",
+    "Falas da finalização não são mais cortadas, e cada personagem tem seu tom de voz."
+   ],
+   "capa": "https://athyrson007.github.io/project-rabbit/img/visual-estilizado-162.webp",
+   "link": ""
+  },
   {
    "titulo": "1.61: Modo time com caído e reanimar",
    "data": "2026-12-08",
@@ -248,11 +264,11 @@
   }
  ],
  "windows": {
-  "url": "https://github.com/Athyrson007/project-rabbit/releases/download/v1.61/ProjectRabbit-Windows.zip",
-  "sha256": "7314c3ae83c6e93859a04dce9484a2345787fbfff3bd6be19d9a441d21ad2848",
-  "tamanho": 156926286
+  "url": "https://github.com/Athyrson007/project-rabbit/releases/download/v1.62/ProjectRabbit-Windows.zip",
+  "sha256": "efefa194cd5b5f681877fedd6dc72c7ff84697389c843149899d89eb2c43911e",
+  "tamanho": 156957927
  },
  "android": {
-  "url": "https://github.com/Athyrson007/project-rabbit/releases/download/v1.61/ProjectRabbit-Android.apk"
+  "url": "https://github.com/Athyrson007/project-rabbit/releases/download/v1.62/ProjectRabbit-Android.apk"
  }
 }
