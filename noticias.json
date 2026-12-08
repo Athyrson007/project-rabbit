@@ -1,9 +1,25 @@
 {
- "versao": "1.57",
- "minima_online": "1.57",
- "resumo": "Ranking agora tira pontos de quem perde e dá para cair de rank.",
+ "versao": "1.58",
+ "minima_online": "1.58",
+ "resumo": "Atualização dentro do jogo, bandagem e compra andando no desarme, votação de mapa e sangue nos acertos.",
  "baixar": "https://athyrson007.github.io/project-rabbit/#instalar",
  "noticias": [
+  {
+   "titulo": "1.58: atualiza dentro do jogo, bandagem e votação de mapa",
+   "data": "2026-12-08",
+   "versao": "1.58",
+   "texto": "Baixe a 1.58 pelo site uma última vez: a partir dela, as próximas versões atualizam pelo botão ATUALIZAR no próprio jogo (no Windows). Versões diferentes não entram na mesma sala.",
+   "itens": [
+    "Atualização dentro do jogo: no Windows, o botão ATUALIZAR baixa a versão nova com barra de progresso, instala e reabre sozinho. No Android, baixa o APK direto.",
+    "Desarme: na compra dá para andar dentro da base (parede transparente como no Valorant) e a loja fecha quando a rodada começa.",
+    "Desarme: a vida não volta mais sozinha. Compre Bandagem na loja ($300, até 2) e aperte Q: 4 segundos enrolando o braço e cura 70% da vida.",
+    "Mata-mata, em equipe e Gun Game: no fim da partida todo mundo vota no próximo modo e mapa.",
+    "Sangue onde a bala acerta, em todos os modos. Animação de digitar o código da bomba refeita.",
+    "Correção: a escalada perto de plataforma baixa não sai mais correndo e atravessando paredes."
+   ],
+   "capa": "https://athyrson007.github.io/project-rabbit/img/mapa.webp",
+   "link": ""
+  },
   {
    "titulo": "Ranking: perder pontos e cair de rank",
    "data": "2026-12-04",
@@ -183,5 +199,13 @@
    "capa": "https://athyrson007.github.io/project-rabbit/img/parede.webp",
    "link": ""
   }
- ]
+ ],
+ "windows": {
+  "url": "https://github.com/Athyrson007/project-rabbit/raw/downloads/ProjectRabbit-Windows.zip",
+  "sha256": "e98e8dce8f07a16d3c47c518088e34f2f813eb4bc02bedb0a1e7f90caaa8eecc",
+  "tamanho": 97090906
+ },
+ "android": {
+  "url": "https://github.com/Athyrson007/project-rabbit/raw/downloads/ProjectRabbit-Android.apk"
+ }
 }
