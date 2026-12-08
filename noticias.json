@@ -1,9 +1,24 @@
 {
- "versao": "1.59",
- "minima_online": "1.59",
- "resumo": "Menu novo em 3D, replay das partidas, os 4 mapas remodelados, mapa tático no M e bomba C4.",
+ "versao": "1.60",
+ "minima_online": "1.60",
+ "resumo": "Arena virou um quarto de brinquedos para parkour, desarme mais justo e medição de desempenho escondida.",
  "baixar": "https://athyrson007.github.io/project-rabbit/#instalar",
  "noticias": [
+  {
+   "titulo": "1.60: Arena de brinquedo para parkour",
+   "data": "2026-12-08",
+   "versao": "1.60",
+   "texto": "No Windows, atualize pelo botão ATUALIZAR no próprio jogo (ou baixe pelo site). Versões diferentes não entram na mesma sala.",
+   "itens": [
+    "A Arena virou um quarto de brinquedos gigantes, feita para o parkour: torres de blocos para escalar, pontes de régua com vãos para pular, dominós para correr na parede, um livro gigante com escorregadores, túneis e passarelas de livros.",
+    "Na Arena está tudo liberado: loja de graça e todos os modos, inclusive o Desarme.",
+    "Desarme: ninguém leva dano antes da primeira rodada começar.",
+    "Medição de desempenho escondida: toque 5 vezes na versão, no rodapé do menu. O jogo testa todos os mapas e mostra o resultado já copiado, para você mandar no Discord.",
+    "Corrigidos erros das marcas de tiro e de sangue a partir da segunda partida seguida."
+   ],
+   "capa": "https://athyrson007.github.io/project-rabbit/img/arena-160.webp",
+   "link": ""
+  },
   {
    "titulo": "1.59: menu novo, replay e mapas remodelados",
    "data": "2026-12-08",
@@ -216,11 +231,11 @@
   }
  ],
  "windows": {
-  "url": "https://github.com/Athyrson007/project-rabbit/releases/download/v1.59/ProjectRabbit-Windows.zip",
-  "sha256": "9c6bf35fc96bd55579379fe7cc5eeea9acad494aed40598bd77cbc0e542bed4a",
-  "tamanho": 156866887
+  "url": "https://github.com/Athyrson007/project-rabbit/releases/download/v1.60/ProjectRabbit-Windows.zip",
+  "sha256": "c5290195ec93b3aef0b3673d05536dde2fcfc712932d311634bada42c38a5ab6",
+  "tamanho": 156884632
  },
  "android": {
-  "url": "https://github.com/Athyrson007/project-rabbit/releases/download/v1.59/ProjectRabbit-Android.apk"
+  "url": "https://github.com/Athyrson007/project-rabbit/releases/download/v1.60/ProjectRabbit-Android.apk"
  }
 }
