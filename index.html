@@ -118,6 +118,7 @@ video { width: 100%; background: #000; border-radius: var(--raio); }
 @keyframes troca { from { transform: translateX(26px) scale(.96); opacity: .2; } }
 .trilho { display: inline-flex; gap: 4px; padding: 4px; border-radius: 999px; background: rgb(0 0 0 / .35); border: 1px solid var(--fio); }
 .quem button { border: 0; cursor: pointer; background: transparent; font: italic 800 1.25rem var(--titulo); text-transform: uppercase; padding: .45rem 1.4rem; min-height: 44px; border-radius: 999px; color: var(--cinza); transition: background .18s, color .18s; }
+.quem.trilho { flex-wrap: wrap; border-radius: 1.6rem; }
 .quem button[aria-pressed="true"] { background: var(--vermelho); color: #fff; box-shadow: var(--brilho); }
 .cores { display: grid; grid-template-columns: repeat(5, minmax(0, 52px)); gap: 10px; }
 .cores button { border: 0; cursor: pointer; aspect-ratio: 1; min-height: 44px; border-radius: var(--raio-p); background: var(--c); box-shadow: inset 0 0 0 2px rgb(255 255 255 / .18); transition: transform .15s, box-shadow .15s; }
@@ -240,17 +241,17 @@ footer img { width: 34px; border-radius: 8px; }
   <div class="arte"></div>
   <canvas id="brasas" aria-hidden="true"></canvas>
   <div class="faixa">
-    <a class="selo" href="#novidades"><b>Novo</b>Versão 1.65: sem travar no primeiro tiro</a>
+    <a class="selo" href="#novidades"><b>Novo</b>Versão 1.66: Morro do Coelho e modo Domínio</a>
     <h1><span>Corra.</span><span>Atire.</span><span>Sobreviva.</span></h1>
     <p>Project Rabbit é um jogo de tiro em terceira pessoa com parkour. Jogue sozinho contra bots ou crie a sua sala e chame os amigos, no PC e no celular.</p>
     <div class="botoes">
-      <a class="botao" href="https://github.com/Athyrson007/project-rabbit/releases/latest/download/ProjectRabbit-Windows.zip">Baixar para Windows<small>versão 1.65 · 173 MB</small></a>
-      <a class="botao claro" data-baixar="android" href="https://github.com/Athyrson007/project-rabbit/releases/latest/download/ProjectRabbit-Android.apk">Baixar para Android<small>versão 1.65 · 164 MB</small></a>
+      <a class="botao" href="https://github.com/Athyrson007/project-rabbit/releases/latest/download/ProjectRabbit-Windows.zip">Baixar para Windows<small>versão 1.66 · 186 MB</small></a>
+      <a class="botao claro" data-baixar="android" href="https://github.com/Athyrson007/project-rabbit/releases/latest/download/ProjectRabbit-Android.apk">Baixar para Android<small>versão 1.66 · 177 MB</small></a>
     </div>
   </div>
 </div>
 
-<div class="fita" aria-hidden="true"><div id="fita"><span>Corra pela parede<b>/</b></span><span>Deslize<b>/</b></span><span>31 armas<b>/</b></span><span>Cinco modos online<b>/</b></span><span>PC e celular na mesma sala<b>/</b></span><span>Até 8 jogadores<b>/</b></span><span>Grátis<b>/</b></span></div></div>
+<div class="fita" aria-hidden="true"><div id="fita"><span>Corra pela parede<b>/</b></span><span>Deslize<b>/</b></span><span>31 armas<b>/</b></span><span>Seis modos online<b>/</b></span><span>PC e celular na mesma sala<b>/</b></span><span>Até 8 jogadores<b>/</b></span><span>Grátis<b>/</b></span></div></div>
 
 <main>
 <section id="sobre">
@@ -259,7 +260,7 @@ footer img { width: 34px; border-radius: 8px; }
       <span class="rotulo">Sobre o jogo</span>
       <h2>A parede também é caminho</h2>
       <p>Um shooter multiplayer em terceira pessoa em que a movimentação vale tanto quanto a mira. Corra na parede atirando, deslize atirando, escale e caia em cima do inimigo.</p>
-      <p>São cinco modos online, cinco mapas e salas criadas pelos jogadores, no PC e no Android. Feito de forma independente, por uma pessoa só.</p>
+      <p>São seis modos online, sete mapas, conversa por voz e salas criadas pelos jogadores, no PC e no Android. Feito de forma independente, por uma pessoa só.</p>
     </div>
     <figure class="quadro entra dir"><img src="img/parede.webp" width="1280" height="720" alt="O coelho corre na lateral de um contêiner laranja"></figure>
   </div>
@@ -271,10 +272,12 @@ footer img { width: 34px; border-radius: 8px; }
       <div class="pilha">
         <span class="rotulo">Personagens</span>
         <h2>Escolha o seu</h2>
-        <p>Dois personagens, dez visuais cada. Troque aqui e veja como você entra na partida.</p>
+        <p>Quatro personagens, sete visuais cada. Troque aqui e veja como você entra na partida.</p>
         <div class="quem trilho" role="group" aria-label="Personagem">
           <button type="button" data-p="coelho" aria-pressed="true">Coelho</button>
           <button type="button" data-p="mercenario" aria-pressed="false">Mercenário</button>
+          <button type="button" data-p="mascarado" aria-pressed="false">Mascarado</button>
+          <button type="button" data-p="recruta" aria-pressed="false">Recruta</button>
         </div>
         <div class="cores" id="cores" role="group" aria-label="Cor ou roupa"></div>
         <div class="nome-cor" id="nome-cor" aria-live="polite">Vermelho</div>
@@ -287,13 +290,14 @@ footer img { width: 34px; border-radius: 8px; }
 <section id="modos" style="padding-top:0">
   <div class="faixa pilha" style="gap:1.6rem">
     <span class="rotulo">Modos de jogo</span>
-    <h2>Cinco jeitos de jogar online</h2>
+    <h2>Seis jeitos de jogar online</h2>
     <ul class="modos">
       <li class="modo"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="7"/><path d="M12 2v5M12 17v5M2 12h5M17 12h5"/></svg><small>Todos contra todos</small><h3>Mata-mata</h3><p>Cada um por si. Vence quem somar mais abates.</p></li>
       <li class="modo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6z"/><path d="M12 3v18"/></svg><small>Azul x Vermelho</small><h3>Equipes</h3><p>Azul contra vermelho, por rodadas e sem renascer. Caiu? Fica de quatro até um colega reanimar.</p></li>
       <li class="modo"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="14" r="7"/><path d="m16 9 2.5-2.5M18 4l1 1M21 5l-1 1M20 2v1.5"/></svg><small>Rodadas, A ou B</small><h3>Bomba</h3><p>Rodadas sem renascer. Plante ou desarme no A ou no B.</p></li>
       <li class="modo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h16l2 2v2H11l-1 2v5H5l1-7H3z"/><path d="M12 12v2"/></svg><small>Uma arma por vez</small><h3>Gun Game</h3><p>Cada abate troca a arma. Vence quem completar todas.</p></li>
       <li class="modo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4l2 3M17 3l-1 4M19 6l-3 1"/><path d="M15 8 5 20l-1-1L13 8a2 2 0 0 1 2 0z"/></svg><small>Pegue e fuja</small><h3>Cenoura</h3><p>Quem pega a cenoura corre mais e soma pontos, mas não atira. Todos caçam quem está com ela.</p></li>
+      <li class="modo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4M6 4h11l-2 4 2 4H6"/></svg><small>Polícia x Bandidos</small><h3>Domínio</h3><p>No Morro do Coelho: tome o meio, segure e depois ataque a área do inimigo.</p></li>
       <li class="modo solo"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01M3 13v2M21 13v2"/></svg><small>Sozinho</small><h3>Contra bots</h3><p>Em três dificuldades, sem precisar de internet.</p></li>
       <li class="modo solo"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M10 2h4"/></svg><small>Sozinho</small><h3>Treino</h3><p>Tutorial, estande de tiro e um percurso de parkour com tempo.</p></li>
     </ul>
@@ -334,6 +338,7 @@ footer img { width: 34px; border-radius: 8px; }
     </div>
     <h2 style="margin-top:1.4rem">Dentro do jogo</h2>
     <div class="galeria">
+      <figure class="quadro"><img src="img/morro-166.webp" width="1280" height="720" loading="lazy" alt="Morro do Coelho: casas coloridas no morro ao pôr do sol, com a quadra no meio"></figure>
       <figure class="quadro"><img src="img/menu-150.webp" width="1280" height="720" loading="lazy" alt="Menu do jogo, com o personagem em 3D no galpão"></figure>
       <figure class="quadro"><img src="img/g/arena.webp" width="1280" height="720" loading="lazy" alt="Arena vista do alto, com o galpão e a ponte"></figure>
       <figure class="quadro"><img src="img/g/canteiro-1.webp" width="1280" height="720" loading="lazy" alt="Coelho mira no meio do canteiro de obras"></figure>
@@ -372,7 +377,7 @@ footer img { width: 34px; border-radius: 8px; }
     <div class="downloads">
       <div class="painel">
       <h2>Windows</h2>
-      <dl class="dados"><dt>Versão</dt><dd>1.65</dd><dt>Tamanho</dt><dd>173 MB</dd><dt>Atualizado</dt><dd>10 de dezembro de 2026</dd><dt>Precisa de</dt><dd>Windows de 64 bits e placa de vídeo com Vulkan</dd></dl>
+      <dl class="dados"><dt>Versão</dt><dd>1.66</dd><dt>Tamanho</dt><dd>186 MB</dd><dt>Atualizado</dt><dd>10 de dezembro de 2026</dd><dt>Precisa de</dt><dd>Windows de 64 bits e placa de vídeo com Vulkan</dd></dl>
       <a class="botao" href="https://github.com/Athyrson007/project-rabbit/releases/latest/download/ProjectRabbit-Windows.zip">Baixar para Windows</a>
       <ol>
         <li>Baixe o zip e extraia todos os arquivos para uma pasta.</li>
@@ -382,7 +387,7 @@ footer img { width: 34px; border-radius: 8px; }
       </div>
       <div class="painel">
       <h2>Android</h2>
-      <dl class="dados"><dt>Versão</dt><dd>1.65</dd><dt>Tamanho</dt><dd>164 MB</dd><dt>Atualizado</dt><dd>10 de dezembro de 2026</dd><dt>Precisa de</dt><dd>Android 7 ou mais novo, de 64 bits, com Vulkan</dd></dl>
+      <dl class="dados"><dt>Versão</dt><dd>1.66</dd><dt>Tamanho</dt><dd>177 MB</dd><dt>Atualizado</dt><dd>10 de dezembro de 2026</dd><dt>Precisa de</dt><dd>Android 7 ou mais novo, de 64 bits, com Vulkan</dd></dl>
       <a class="botao" data-baixar="android" href="https://github.com/Athyrson007/project-rabbit/releases/latest/download/ProjectRabbit-Android.apk">Baixar para Android</a>
       <ol>
         <li>Baixe o APK no celular. É preciso um aparelho de 64 bits.</li>
@@ -401,7 +406,7 @@ footer img { width: 34px; border-radius: 8px; }
         <span class="rotulo">Online</span>
         <h2>Crie a sua sala</h2>
         <p>No menu, em <strong>Jogar</strong>, deixe marcado <strong>Online</strong> e toque em <strong>Jogar</strong>. Entre numa sala da lista ou toque em <strong>Criar sala</strong> e escolha o modo, o mapa, o nome e, se quiser, uma senha.</p>
-        <p>PC e celular jogam juntos, até 8 pessoas, sem criar conta. Monte um grupo no menu e entre com até 3 amigos na mesma sala. Todos precisam da mesma versão (1.65 com 1.65).</p>
+        <p>PC e celular jogam juntos, até 8 pessoas, sem criar conta. Monte um grupo no menu e entre com até 3 amigos na mesma sala. Todos precisam da mesma versão (1.66 com 1.66).</p>
       </div>
       <figure class="quadro entra dir"><img src="img/menu-150.webp" width="1280" height="720" loading="lazy" alt="Menu do jogo, com o coelho no galpão e o botão Jogar"></figure>
     </div>
@@ -477,9 +482,9 @@ footer img { width: 34px; border-radius: 8px; }
   <h2 id="escolha-titulo">Baixar para Android</h2>
   <p>As duas jogam juntas, nas mesmas salas.</p>
   <div class="opcoes" data-so="android">
-    <div class="opcao"><strong>Normal</strong><p>O visual completo. Para celular bom.</p><small>Android 7 ou mais novo, 64 bits, Vulkan · <span id="tam-android">164 MB</span></small>
+    <div class="opcao"><strong>Normal</strong><p>O visual completo. Para celular bom.</p><small>Android 7 ou mais novo, 64 bits, Vulkan · <span id="tam-android">177 MB</span></small>
       <a class="botao" href="https://github.com/Athyrson007/project-rabbit/releases/latest/download/ProjectRabbit-Android.apk">Baixar Normal</a></div>
-    <div class="opcao"><strong>Lite</strong><p>O mesmo jogo com visual mais simples. Para celular mais fraco ou que esquenta.</p><small>Android 7 ou mais novo, 64 bits · <span id="tam-android-lite">115 MB</span></small>
+    <div class="opcao"><strong>Lite</strong><p>O mesmo jogo com visual mais simples. Para celular mais fraco ou que esquenta.</p><small>Android 7 ou mais novo, 64 bits · <span id="tam-android-lite">126 MB</span></small>
       <a class="botao claro" href="https://github.com/Athyrson007/project-rabbit/releases/latest/download/ProjectRabbit-Lite-Android.apk">Baixar Lite</a></div>
   </div>
 </dialog>
@@ -508,14 +513,16 @@ const parado = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 /* ---- seletor */
 const VISUAIS = {
-  coelho: [["Vermelho","#cc1a1f"],["Azul","#2666f2"],["Verde","#33bf4d"],["Amarelo","#f2cc26"],["Laranja","#f2731a"],["Roxo","#8c40e6"],["Rosa","#f259b3"],["Ciano","#26d9e6"],["Branco","#ebebf2"],["Preto","#1f1f24"]],
-  mercenario: [["Oliva","#6b663d"],["Urbano","#757578"],["Neve","#d1d1d6"],["Floresta","#425729"],["Selva","#2e6633"],["Deserto","#8c6638"],["Tigre","#a8752e"],["Areia","#b39e6b"],["Árido","#ccb880"],["Preto","#1f1f21"]]
+  coelho: [["Vermelho","#cc1a1f"],["Azul","#2666f2"],["Verde","#33bf4d"],["Amarelo","#f2cc26"],["Roxo","#8c40e6"],["Branco","#ebebf2"],["Preto","#1f1f24"]],
+  mercenario: [["Oliva","#6b663d"],["Urbano","#757578"],["Neve","#d1d1d6"],["Floresta","#425729"],["Deserto","#8c6638"],["Tigre","#a8752e"],["Preto","#1f1f21"]],
+  mascarado: [["Natural","#9e7359"],["Clara","#dbad91"],["Rosada","#cc967d"],["Dourada","#c7996b"],["Morena","#80573d"],["Marrom","#61402b"],["Negra","#422b1f"]],
+  recruta: [["Natural","#bf9678"],["Muito clara","#e6baa1"],["Clara","#d4a88c"],["Rosada","#d1947d"],["Bronzeada","#b88059"],["Morena clara","#a67554"],["Morena","#8c5e42"]]
 };
 let quem = "coelho";
 function vestir(i) {
   const img = $("boneco"), nome = VISUAIS[quem][i][0];
   img.src = `img/p/${quem}_${i}.webp`;
-  img.alt = `${quem === "coelho" ? "Coelho" : "Mercenário"}, ${nome.toLowerCase()}`;
+  img.alt = `${{coelho: "Coelho", mercenario: "Mercenário", mascarado: "Mascarado", recruta: "Recruta"}[quem]}, ${nome.toLowerCase()}`;
   img.classList.remove("troca"); void img.offsetWidth; img.classList.add("troca");
   $("nome-cor").textContent = nome;
   [...$("cores").children].forEach((b, j) => b.setAttribute("aria-pressed", j === i));

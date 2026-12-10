@@ -1,9 +1,29 @@
 {
- "versao": "1.65",
- "minima_online": "1.65",
- "resumo": "O jogo prepara tudo no carregamento da partida: acabou a travada no primeiro tiro.",
+ "versao": "1.66",
+ "minima_online": "1.66",
+ "resumo": "Mapa novo, o Morro do Coelho, com o modo Domínio; chat de voz; um quarto personagem; e a versão Lite consertada.",
  "baixar": "https://athyrson007.github.io/project-rabbit/#instalar",
  "noticias": [
+  {
+   "titulo": "1.66: Morro do Coelho, chat de voz e Lite consertada",
+   "data": "2026-12-10",
+   "versao": "1.66",
+   "texto": "Use o botão ATUALIZAR no próprio jogo. Se ele não baixar, pegue pelo site. Versões diferentes não entram na mesma sala.",
+   "itens": [
+    "Mapa novo: o Morro do Coelho, com casas em que dá para entrar, terraços, becos e muros com buraco para atirar. Tem Mata-mata, Equipe e o modo novo. Ainda em testes.",
+    "Modo novo, o Domínio: polícia contra bandidos, 8 minutos. Tome o meio do morro, segure e ataque a área do inimigo. Só no Morro do Coelho.",
+    "Chat de voz na partida, no PC e no celular. Fale com quem está perto ou só com o time; liga e desliga em Opções › Voz.",
+    "Personagem novo: o Recruta. E o Mascarado agora muda o tom de pele.",
+    "Agora são 7 cores em cada personagem. Se a sua saiu, o jogo troca pela mais parecida.",
+    "O coice aparece no braço em todas as armas, e a arma fica na altura do ombro ao mirar.",
+    "Finalização no inimigo caído refeita. Quem está caído não segura mais a arma.",
+    "As corridas e pulos do Coelho não dão mais trancos, e sumiram as bolinhas que flutuavam ao mirar e ao usar sniper.",
+    "As suas configurações ficam guardadas quando o jogo atualiza.",
+    "Lite: cabeças, armas e acessórios inteiros, mapas sem peças tortas, janelas abertas e mais leve. O Morro do Coelho e o Domínio ainda não existem na Lite."
+   ],
+   "capa": "https://athyrson007.github.io/project-rabbit/img/morro-166.webp",
+   "link": ""
+  },
   {
    "titulo": "1.65: Sem travar no primeiro tiro",
    "data": "2026-12-10",
@@ -313,18 +333,18 @@
   }
  ],
  "windows": {
-  "url": "https://github.com/Athyrson007/project-rabbit/releases/download/v1.65/ProjectRabbit-Windows.zip",
-  "sha256": "4b51d9dc8b0f89f8f54c62273256356a1097b87b9d36560daaf83c6d67e0f846",
-  "tamanho": 173153202
+  "url": "https://github.com/Athyrson007/project-rabbit/releases/download/v1.66/ProjectRabbit-Windows.zip",
+  "sha256": "0c1341751086d6bb74088ecbc2ceb5fb0d4dfb9d990328a6fb62b68976b1cbf3",
+  "tamanho": 185723331
  },
  "android": {
-  "url": "https://github.com/Athyrson007/project-rabbit/releases/download/v1.65/ProjectRabbit-Android.apk",
-  "sha256": "0b29d34fc3c052ad08dda49ef2f416ffa254e1484a4e3352a166a8122b834e06",
-  "tamanho": 164209072
+  "url": "https://github.com/Athyrson007/project-rabbit/releases/download/v1.66/ProjectRabbit-Android.apk",
+  "sha256": "f2b50daae81bb9a4d8c66122957901cd176db9af49a1d34559954e62d82625b5",
+  "tamanho": 176782054
  },
  "android_lite": {
-  "url": "https://github.com/Athyrson007/project-rabbit/releases/download/v1.65/ProjectRabbit-Lite-Android.apk",
-  "sha256": "a1349b56d0688cf1df7663c7fc39608d499943e2bf045ef3899abb1da7093d75",
-  "tamanho": 114559551
+  "url": "https://github.com/Athyrson007/project-rabbit/releases/download/v1.66/ProjectRabbit-Lite-Android.apk",
+  "sha256": "b6b7147b63d14a49d4fd021e30df355e6032b268a1bcb56ddcd7b1a30ed20df3",
+  "tamanho": 126163043
  }
 }
