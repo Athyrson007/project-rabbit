@@ -161,6 +161,18 @@ kbd { font: 700 .85rem var(--texto); padding: .1rem .45rem; border-radius: 6px; 
 .artes .quadro { grid-column: span 3; }
 .artes .quadro:nth-child(-n+2) { grid-column: span 6; }
 @media (max-width: 760px) { .artes { grid-template-columns: 1fr 1fr; } .artes .quadro, .artes .quadro:nth-child(-n+2) { grid-column: span 1; } }
+.escolha { width: min(46rem, calc(100vw - 2rem)); max-height: calc(100dvh - 2rem); margin: auto; padding: clamp(1.2rem, 4vw, 2rem); color: var(--osso); background: var(--noite-2); border: 1px solid var(--fio); border-top: 2px solid var(--vermelho); border-radius: var(--raio); box-shadow: var(--sombra); overflow: auto; }
+.escolha::backdrop { background: rgb(0 0 0 / .72); backdrop-filter: blur(4px); }
+.escolha h2 { margin: 0 2.5rem .3rem 0; }
+.escolha > p { color: var(--cinza); margin-bottom: 1.1rem; }
+.escolha .fechar { position: absolute; top: .9rem; right: .9rem; width: 2.75rem; height: 2.75rem; border: 1px solid var(--fio); border-radius: var(--raio-p); background: none; color: var(--osso); font-size: 1.4rem; line-height: 1; cursor: pointer; }
+.escolha .fechar:hover { border-color: var(--vermelho-claro); }
+.opcoes[hidden] { display: none !important; }
+.opcoes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: .9rem; }
+.opcao { display: flex; flex-direction: column; gap: .5rem; padding: 1.1rem; border: 1px solid var(--fio); border-radius: var(--raio-p); background: rgb(255 255 255 / .04); }
+.opcao strong { font: 700 1.6rem/1.1 var(--titulo); text-transform: uppercase; }
+.opcao p { color: var(--cinza); flex: 1; }
+.opcao small { color: var(--cinza); }
 .downloads { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: 1rem; align-items: start; }
 .downloads .painel { display: flex; flex-direction: column; gap: 1rem; }
 .downloads ol { color: var(--cinza); }
@@ -228,12 +240,12 @@ footer img { width: 34px; border-radius: 8px; }
   <div class="arte"></div>
   <canvas id="brasas" aria-hidden="true"></canvas>
   <div class="faixa">
-    <a class="selo" href="#novidades"><b>Novo</b>Versão 1.62: visual estilizado, filtros e Loadout</a>
+    <a class="selo" href="#novidades"><b>Novo</b>Versão 1.63: armas novas em folha, mapa Navio e versão Lite</a>
     <h1><span>Corra.</span><span>Atire.</span><span>Sobreviva.</span></h1>
     <p>Project Rabbit é um jogo de tiro em terceira pessoa com parkour. Jogue sozinho contra bots ou crie a sua sala e chame os amigos, no PC e no celular.</p>
     <div class="botoes">
-      <a class="botao" href="https://github.com/Athyrson007/project-rabbit/releases/latest/download/ProjectRabbit-Windows.zip">Baixar para Windows<small>versão 1.62 · 157 MB</small></a>
-      <a class="botao claro" href="https://github.com/Athyrson007/project-rabbit/releases/latest/download/ProjectRabbit-Android.apk">Baixar para Android<small>versão 1.62 · 148 MB</small></a>
+      <a class="botao" data-baixar="windows" href="https://github.com/Athyrson007/project-rabbit/releases/latest/download/ProjectRabbit-Windows.zip">Baixar para Windows<small>versão 1.63 · 173 MB</small></a>
+      <a class="botao claro" data-baixar="android" href="https://github.com/Athyrson007/project-rabbit/releases/latest/download/ProjectRabbit-Android.apk">Baixar para Android<small>versão 1.63 · 164 MB</small></a>
     </div>
   </div>
 </div>
@@ -360,22 +372,22 @@ footer img { width: 34px; border-radius: 8px; }
     <div class="downloads">
       <div class="painel">
       <h2>Windows</h2>
-      <dl class="dados"><dt>Versão</dt><dd>1.62</dd><dt>Tamanho</dt><dd>157 MB</dd><dt>Atualizado</dt><dd>8 de dezembro de 2026</dd><dt>Precisa de</dt><dd>Windows de 64 bits e placa de vídeo com Vulkan</dd></dl>
-      <a class="botao" href="https://github.com/Athyrson007/project-rabbit/releases/latest/download/ProjectRabbit-Windows.zip">Baixar para Windows</a>
+      <dl class="dados"><dt>Versão</dt><dd>1.63</dd><dt>Tamanho</dt><dd>173 MB</dd><dt>Atualizado</dt><dd>10 de dezembro de 2026</dd><dt>Precisa de</dt><dd>Windows de 64 bits e placa de vídeo com Vulkan</dd></dl>
+      <a class="botao" data-baixar="windows" href="https://github.com/Athyrson007/project-rabbit/releases/latest/download/ProjectRabbit-Windows.zip">Baixar para Windows</a>
       <ol>
         <li>Baixe o zip e extraia todos os arquivos para uma pasta.</li>
-        <li>Abra <strong>ProjectRabbit.exe</strong>.</li>
+        <li>Abra <strong>ProjectRabbit.exe</strong> (na Lite, <strong>ProjectRabbitLite.exe</strong>).</li>
         <li>O Windows pode avisar que não conhece o programa, porque ele não tem assinatura digital. Confira se o arquivo veio desta página antes de continuar.</li>
       </ol>
       </div>
       <div class="painel">
       <h2>Android</h2>
-      <dl class="dados"><dt>Versão</dt><dd>1.62</dd><dt>Tamanho</dt><dd>148 MB</dd><dt>Atualizado</dt><dd>8 de dezembro de 2026</dd><dt>Precisa de</dt><dd>Android 7 ou mais novo, de 64 bits, com Vulkan</dd></dl>
-      <a class="botao" href="https://github.com/Athyrson007/project-rabbit/releases/latest/download/ProjectRabbit-Android.apk">Baixar para Android</a>
+      <dl class="dados"><dt>Versão</dt><dd>1.63</dd><dt>Tamanho</dt><dd>164 MB</dd><dt>Atualizado</dt><dd>10 de dezembro de 2026</dd><dt>Precisa de</dt><dd>Android 7 ou mais novo, de 64 bits, com Vulkan</dd></dl>
+      <a class="botao" data-baixar="android" href="https://github.com/Athyrson007/project-rabbit/releases/latest/download/ProjectRabbit-Android.apk">Baixar para Android</a>
       <ol>
         <li>Baixe o APK no celular. É preciso um aparelho de 64 bits.</li>
         <li>Abra o arquivo e permita a instalação por esse navegador quando o Android pedir.</li>
-        <li>Para o jogo ficar mais leve, deixe a qualidade em <strong>Média</strong> nas opções.</li>
+        <li>Celular mais fraco? Escolha a versão <strong>Lite</strong> ao baixar.</li>
       </ol>
       </div>
     </div>
@@ -389,7 +401,7 @@ footer img { width: 34px; border-radius: 8px; }
         <span class="rotulo">Online</span>
         <h2>Crie a sua sala</h2>
         <p>No menu, em <strong>Jogar</strong>, deixe marcado <strong>Online</strong> e toque em <strong>Jogar</strong>. Entre numa sala da lista ou toque em <strong>Criar sala</strong> e escolha o modo, o mapa, o nome e, se quiser, uma senha.</p>
-        <p>PC e celular jogam juntos, até 8 pessoas, sem criar conta. Monte um grupo no menu e entre com até 3 amigos na mesma sala. Todos precisam da mesma versão.</p>
+        <p>PC e celular jogam juntos, na versão Normal ou Lite, até 8 pessoas, sem criar conta. Monte um grupo no menu e entre com até 3 amigos na mesma sala. Todos precisam da mesma versão (1.63 com 1.63).</p>
       </div>
       <figure class="quadro entra dir"><img src="img/menu-150.webp" width="1280" height="720" loading="lazy" alt="Menu do jogo, com o coelho no galpão e o botão Jogar"></figure>
     </div>
@@ -460,7 +472,40 @@ footer img { width: 34px; border-radius: 8px; }
   </div>
 </footer>
 
+<dialog class="escolha" id="escolha" aria-labelledby="escolha-titulo">
+  <button class="fechar" type="button" aria-label="Fechar">×</button>
+  <h2 id="escolha-titulo">Qual versão?</h2>
+  <p>As duas jogam juntas, nas mesmas salas.</p>
+  <div class="opcoes" data-so="windows">
+    <div class="opcao"><strong>Normal</strong><p>O visual completo, com sombras, brilho e reflexos. Para PC com placa de vídeo.</p><small>Windows 64 bits, Vulkan · <span id="tam-windows">173 MB</span></small>
+      <a class="botao" href="https://github.com/Athyrson007/project-rabbit/releases/latest/download/ProjectRabbit-Windows.zip">Baixar Normal</a></div>
+    <div class="opcao"><strong>Lite</strong><p>O mesmo jogo com visual mais simples. Para PC fraco, notebook ou se a Normal travar.</p><small>Windows 64 bits · <span id="tam-windows-lite">125 MB</span></small>
+      <a class="botao claro" href="https://github.com/Athyrson007/project-rabbit/releases/latest/download/ProjectRabbit-Lite-Windows.zip">Baixar Lite</a></div>
+  </div>
+  <div class="opcoes" data-so="android">
+    <div class="opcao"><strong>Normal</strong><p>O visual completo. Para celular bom.</p><small>Android 7 ou mais novo, 64 bits, Vulkan · <span id="tam-android">164 MB</span></small>
+      <a class="botao" href="https://github.com/Athyrson007/project-rabbit/releases/latest/download/ProjectRabbit-Android.apk">Baixar Normal</a></div>
+    <div class="opcao"><strong>Lite</strong><p>O mesmo jogo com visual mais simples. Para celular mais fraco ou que esquenta.</p><small>Android 7 ou mais novo, 64 bits · <span id="tam-android-lite">115 MB</span></small>
+      <a class="botao claro" href="https://github.com/Athyrson007/project-rabbit/releases/latest/download/ProjectRabbit-Lite-Android.apk">Baixar Lite</a></div>
+  </div>
+</dialog>
+
 <script>
+/* ---- baixar: escolhe Normal ou Lite (sem JavaScript, o botão baixa a Normal) */
+{
+  const esc = document.getElementById("escolha");
+  document.querySelectorAll("[data-baixar]").forEach(b => b.addEventListener("click", e => {
+    if (!esc.showModal) return;
+    e.preventDefault();
+    const so = b.dataset.baixar;
+    document.getElementById("escolha-titulo").textContent = so === "windows" ? "Baixar para Windows" : "Baixar para Android";
+    esc.querySelectorAll("[data-so]").forEach(o => o.hidden = o.dataset.so !== so);
+    esc.showModal();
+  }));
+  esc.querySelector(".fechar").onclick = () => esc.close();
+  esc.addEventListener("click", e => { if (e.target === esc || e.target.closest("a")) esc.close(); });
+}
+
 /* ---- APOIO: o Pix fica em pix.html; link de doação vazio = botão escondido */
 const LINK_DOACAO = "";
 

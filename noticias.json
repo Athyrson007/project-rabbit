@@ -1,9 +1,28 @@
 {
- "versao": "1.62",
- "minima_online": "1.62",
- "resumo": "Visual estilizado com ferrugem e poças, filtros de cor, aba Loadout e tecla com várias funções.",
+ "versao": "1.63",
+ "minima_online": "1.63",
+ "resumo": "Armas com visual de verdade, novos acessórios, mapa Navio, mira térmica e a versão Lite.",
  "baixar": "https://athyrson007.github.io/project-rabbit/#instalar",
  "noticias": [
+  {
+   "titulo": "1.63: Armas de verdade, mapa Navio e versão Lite",
+   "data": "2026-12-10",
+   "versao": "1.63",
+   "texto": "No Windows, atualize pelo botão ATUALIZAR no próprio jogo (ou baixe pelo site). Versões diferentes não entram na mesma sala.",
+   "itens": [
+    "Versão Lite, para Windows e Android: o mesmo jogo com visual mais simples, para PC ou celular mais fraco. Joga na mesma sala da versão Normal. Escolha ao clicar em baixar.",
+    "Todas as armas ganharam metal e madeira de verdade, com a aparência de fábrica já como padrão, no Loadout, na loja e na partida.",
+    "Acessórios liberados no Loadout: boca, pente, coronha, empunhadura e miras, com fotos e barras mostrando o que cada um muda.",
+    "Miras novas: ponto vermelho, holográfica, lunetas de 2x a 8x e mira térmica, que mostra os inimigos em brasa.",
+    "Mirar com luneta ou sniper agora é em primeira pessoa. Segure o Shift para prender a respiração.",
+    "Mapa novo no mata-mata em equipe: o Navio, à noite, na tempestade, com contêineres que deslizam com o balanço. Ainda em construção.",
+    "Cada arma tem o seu próprio som de tiro, e o silenciador e o compensador mudam esse som. Menu e respiração também ganharam sons novos.",
+    "As armas aparecem nas costas e na perna, e a arma largada cai no chão e é pega com os acessórios dela.",
+    "O jogo carrega tudo na abertura, com uma barrinha: acabou a travadinha no primeiro tiro, na primeira granada e nas Opções."
+   ],
+   "capa": "https://athyrson007.github.io/project-rabbit/img/parede.webp",
+   "link": ""
+  },
   {
    "titulo": "1.62: Visual estilizado, filtros e Loadout",
    "data": "2026-12-08",
@@ -264,11 +283,19 @@
   }
  ],
  "windows": {
-  "url": "https://github.com/Athyrson007/project-rabbit/releases/download/v1.62/ProjectRabbit-Windows.zip",
-  "sha256": "efefa194cd5b5f681877fedd6dc72c7ff84697389c843149899d89eb2c43911e",
-  "tamanho": 156957927
+  "url": "https://github.com/Athyrson007/project-rabbit/releases/download/v1.63/ProjectRabbit-Windows.zip",
+  "sha256": "2e458a006f132dcd6a607b4de3571d3ae2f6d4a395b66543349f8b36fc93baf9",
+  "tamanho": 173115934
  },
  "android": {
-  "url": "https://github.com/Athyrson007/project-rabbit/releases/download/v1.62/ProjectRabbit-Android.apk"
+  "url": "https://github.com/Athyrson007/project-rabbit/releases/download/v1.63/ProjectRabbit-Android.apk"
+ },
+ "windows_lite": {
+  "url": "https://github.com/Athyrson007/project-rabbit/releases/download/v1.63/ProjectRabbit-Lite-Windows.zip",
+  "sha256": "90e654de47bd96a9f0651d8158a6474dbab4aa166f434229024ab13f0211c519",
+  "tamanho": 125297259
+ },
+ "android_lite": {
+  "url": "https://github.com/Athyrson007/project-rabbit/releases/download/v1.63/ProjectRabbit-Lite-Android.apk"
  }
 }
