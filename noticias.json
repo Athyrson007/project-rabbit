@@ -1,9 +1,25 @@
 {
- "versao": "1.63",
- "minima_online": "1.63",
- "resumo": "Armas com visual de verdade, novos acessórios, mapa Navio, mira térmica e a versão Lite.",
+ "versao": "1.64",
+ "minima_online": "1.64",
+ "resumo": "Mira que gruda na cabeça no celular, botões novos na tela e atualização dentro do jogo no Android.",
  "baixar": "https://athyrson007.github.io/project-rabbit/#instalar",
  "noticias": [
+  {
+   "titulo": "1.64: Celular com mira, botões e atualização novos",
+   "data": "2026-12-10",
+   "versao": "1.64",
+   "texto": "No Windows, use o botão ATUALIZAR no jogo. No Android, baixe pelo site desta vez; da próxima em diante, o jogo baixa sozinho. Versões diferentes não entram na mesma sala.",
+   "itens": [
+    "No celular, abrir a mira agora puxa para a cabeça do inimigo e segue ele. Arraste o dedo para soltar; feche e abra a mira para grudar de novo. Dá para desligar em Opções › Controles.",
+    "Botões da tela em posição nova no celular, para todo mundo. Quem quiser pode mudar de novo em Opções.",
+    "Ícones novos e mais claros para agachar, deslizar, rolar e recarregar. Correndo, o botão de agachar vira o de deslizar.",
+    "No Android, o botão ATUALIZAR baixa a versão nova dentro do próprio jogo. Na primeira vez, o celular pede permissão para instalar.",
+    "A versão Lite se atualiza com a Lite, no PC e no celular.",
+    "O aviso de versão nova não falha mais em aparelhos lentos."
+   ],
+   "capa": "https://athyrson007.github.io/project-rabbit/img/celular.webp",
+   "link": ""
+  },
   {
    "titulo": "1.63: Armas de verdade, mapa Navio e versão Lite",
    "data": "2026-12-10",
@@ -283,19 +299,23 @@
   }
  ],
  "windows": {
-  "url": "https://github.com/Athyrson007/project-rabbit/releases/download/v1.63/ProjectRabbit-Windows.zip",
-  "sha256": "2e458a006f132dcd6a607b4de3571d3ae2f6d4a395b66543349f8b36fc93baf9",
-  "tamanho": 173115934
+  "url": "https://github.com/Athyrson007/project-rabbit/releases/download/v1.64/ProjectRabbit-Windows.zip",
+  "sha256": "20ccddee39877de2652014ea860755e2fc46945b2821353a325046455f604708",
+  "tamanho": 173155146
  },
  "android": {
-  "url": "https://github.com/Athyrson007/project-rabbit/releases/download/v1.63/ProjectRabbit-Android.apk"
+  "url": "https://github.com/Athyrson007/project-rabbit/releases/download/v1.64/ProjectRabbit-Android.apk",
+  "sha256": "6eea869becec0be4d8f722f237f8f3c3d5aa311e8f695371d6d0dfce98df2124",
+  "tamanho": 164204032
  },
  "windows_lite": {
-  "url": "https://github.com/Athyrson007/project-rabbit/releases/download/v1.63/ProjectRabbit-Lite-Windows.zip",
-  "sha256": "90e654de47bd96a9f0651d8158a6474dbab4aa166f434229024ab13f0211c519",
-  "tamanho": 125297259
+  "url": "https://github.com/Athyrson007/project-rabbit/releases/download/v1.64/ProjectRabbit-Lite-Windows.zip",
+  "sha256": "6273950166e8e7c69342cc92f06d3eceb6e417861d08b36608abc864396cb7f9",
+  "tamanho": 125327719
  },
  "android_lite": {
-  "url": "https://github.com/Athyrson007/project-rabbit/releases/download/v1.63/ProjectRabbit-Lite-Android.apk"
+  "url": "https://github.com/Athyrson007/project-rabbit/releases/download/v1.64/ProjectRabbit-Lite-Android.apk",
+  "sha256": "95c283f698b2d0e6c9eea7283e252be511ba777f2cc86428f80be2b481de8d10",
+  "tamanho": 114554507
  }
 }
