@@ -1,9 +1,32 @@
 {
- "versao": "1.66",
- "minima_online": "1.66",
- "resumo": "Mapa novo, o Morro do Coelho, com o modo Domínio; chat de voz; um quarto personagem; e a versão Lite consertada.",
+ "versao": "1.67",
+ "minima_online": "1.67",
+ "resumo": "Fim da tela cinza ao entrar numa sala e do crash no Gun Game com a MRAD. Loja e botões do celular consertados.",
  "baixar": "https://athyrson007.github.io/project-rabbit/#instalar",
  "noticias": [
+  {
+   "titulo": "1.67: Fim da tela cinza e do crash no Gun Game",
+   "data": "2026-12-10",
+   "versao": "1.67",
+   "texto": "Use o botão ATUALIZAR no próprio jogo. Se ele não baixar, pegue pelo site. Versões diferentes não entram na mesma sala.",
+   "itens": [
+    "Entrar numa sala: a tela não fica mais cinza. Se a sala demorar, o jogo tenta de novo sozinho.",
+    "Gun Game: o jogo não fecha mais ao matar com a MRAD.",
+    "Loja: a mesma tecla abre e fecha.",
+    "No celular, com a loja, o chat ou a pausa abertos, os botões do jogo somem. Nada de atirar ou andar sem querer.",
+    "Derrubou alguém? Aparece um ícone na tela, com um som.",
+    "Domínio: as áreas do Morro do Coelho agora são quadradas e maiores.",
+    "Recruta refeito: ombros, quadril e pernas. E quem cai no chão não fica mais corcunda.",
+    "O Mercenário não fica mais com as costas tortas ao mirar.",
+    "As vozes dos personagens não têm mais filtro, e a fala da finalização não acelera.",
+    "As opções de bots aparecem só nas partidas contra bots.",
+    "Na aba Rede Local só se cria sala local. Sala online é na aba Salas na internet.",
+    "O V-Sync vem desligado para quem instalar agora.",
+    "Se o jogo fechar sozinho no Windows, fica um arquivo crash.txt na pasta dele. Mande para a gente em #ajuda-e-bugs no Discord."
+   ],
+   "capa": "https://athyrson007.github.io/project-rabbit/img/morro-166.webp",
+   "link": ""
+  },
   {
    "titulo": "1.66: Morro do Coelho, chat de voz e Lite consertada",
    "data": "2026-12-10",
@@ -333,18 +356,18 @@
   }
  ],
  "windows": {
-  "url": "https://github.com/Athyrson007/project-rabbit/releases/download/v1.66/ProjectRabbit-Windows.zip",
-  "sha256": "0c1341751086d6bb74088ecbc2ceb5fb0d4dfb9d990328a6fb62b68976b1cbf3",
-  "tamanho": 185723331
+  "url": "https://github.com/Athyrson007/project-rabbit/releases/download/v1.67/ProjectRabbit-Windows.zip",
+  "sha256": "ca3ac46b1ecfa17ef8e8a5b41efcd96074e96b4831c70f778358add1eca5d386",
+  "tamanho": 185968620
  },
  "android": {
-  "url": "https://github.com/Athyrson007/project-rabbit/releases/download/v1.66/ProjectRabbit-Android.apk",
-  "sha256": "f2b50daae81bb9a4d8c66122957901cd176db9af49a1d34559954e62d82625b5",
-  "tamanho": 176782054
+  "url": "https://github.com/Athyrson007/project-rabbit/releases/download/v1.67/ProjectRabbit-Android.apk",
+  "sha256": "63d9605e48319d12a6ce4e3eedd496de30d1e9327bb9c8e07f4fd98936c6bdac",
+  "tamanho": 177028395
  },
  "android_lite": {
-  "url": "https://github.com/Athyrson007/project-rabbit/releases/download/v1.66/ProjectRabbit-Lite-Android.apk",
-  "sha256": "b6b7147b63d14a49d4fd021e30df355e6032b268a1bcb56ddcd7b1a30ed20df3",
-  "tamanho": 126163043
+  "url": "https://github.com/Athyrson007/project-rabbit/releases/download/v1.67/ProjectRabbit-Lite-Android.apk",
+  "sha256": "f6c2a6efdf41bbce754022cb19c12f9835c9d264d771bb81930f24c8c190c231",
+  "tamanho": 126186080
  }
 }
