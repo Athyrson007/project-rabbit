@@ -240,12 +240,12 @@ footer img { width: 34px; border-radius: 8px; }
   <div class="arte"></div>
   <canvas id="brasas" aria-hidden="true"></canvas>
   <div class="faixa">
-    <a class="selo" href="#novidades"><b>Novo</b>Versão 1.64: mira e botões novos no celular</a>
+    <a class="selo" href="#novidades"><b>Novo</b>Versão 1.65: sem travar no primeiro tiro</a>
     <h1><span>Corra.</span><span>Atire.</span><span>Sobreviva.</span></h1>
     <p>Project Rabbit é um jogo de tiro em terceira pessoa com parkour. Jogue sozinho contra bots ou crie a sua sala e chame os amigos, no PC e no celular.</p>
     <div class="botoes">
-      <a class="botao" data-baixar="windows" href="https://github.com/Athyrson007/project-rabbit/releases/latest/download/ProjectRabbit-Windows.zip">Baixar para Windows<small>versão 1.64 · 173 MB</small></a>
-      <a class="botao claro" data-baixar="android" href="https://github.com/Athyrson007/project-rabbit/releases/latest/download/ProjectRabbit-Android.apk">Baixar para Android<small>versão 1.64 · 164 MB</small></a>
+      <a class="botao" href="https://github.com/Athyrson007/project-rabbit/releases/latest/download/ProjectRabbit-Windows.zip">Baixar para Windows<small>versão 1.65 · 173 MB</small></a>
+      <a class="botao claro" data-baixar="android" href="https://github.com/Athyrson007/project-rabbit/releases/latest/download/ProjectRabbit-Android.apk">Baixar para Android<small>versão 1.65 · 164 MB</small></a>
     </div>
   </div>
 </div>
@@ -372,17 +372,17 @@ footer img { width: 34px; border-radius: 8px; }
     <div class="downloads">
       <div class="painel">
       <h2>Windows</h2>
-      <dl class="dados"><dt>Versão</dt><dd>1.64</dd><dt>Tamanho</dt><dd>173 MB</dd><dt>Atualizado</dt><dd>10 de dezembro de 2026</dd><dt>Precisa de</dt><dd>Windows de 64 bits e placa de vídeo com Vulkan</dd></dl>
-      <a class="botao" data-baixar="windows" href="https://github.com/Athyrson007/project-rabbit/releases/latest/download/ProjectRabbit-Windows.zip">Baixar para Windows</a>
+      <dl class="dados"><dt>Versão</dt><dd>1.65</dd><dt>Tamanho</dt><dd>173 MB</dd><dt>Atualizado</dt><dd>10 de dezembro de 2026</dd><dt>Precisa de</dt><dd>Windows de 64 bits e placa de vídeo com Vulkan</dd></dl>
+      <a class="botao" href="https://github.com/Athyrson007/project-rabbit/releases/latest/download/ProjectRabbit-Windows.zip">Baixar para Windows</a>
       <ol>
         <li>Baixe o zip e extraia todos os arquivos para uma pasta.</li>
-        <li>Abra <strong>ProjectRabbit.exe</strong> (na Lite, <strong>ProjectRabbitLite.exe</strong>).</li>
+        <li>Abra <strong>ProjectRabbit.exe</strong>.</li>
         <li>O Windows pode avisar que não conhece o programa, porque ele não tem assinatura digital. Confira se o arquivo veio desta página antes de continuar.</li>
       </ol>
       </div>
       <div class="painel">
       <h2>Android</h2>
-      <dl class="dados"><dt>Versão</dt><dd>1.64</dd><dt>Tamanho</dt><dd>164 MB</dd><dt>Atualizado</dt><dd>10 de dezembro de 2026</dd><dt>Precisa de</dt><dd>Android 7 ou mais novo, de 64 bits, com Vulkan</dd></dl>
+      <dl class="dados"><dt>Versão</dt><dd>1.65</dd><dt>Tamanho</dt><dd>164 MB</dd><dt>Atualizado</dt><dd>10 de dezembro de 2026</dd><dt>Precisa de</dt><dd>Android 7 ou mais novo, de 64 bits, com Vulkan</dd></dl>
       <a class="botao" data-baixar="android" href="https://github.com/Athyrson007/project-rabbit/releases/latest/download/ProjectRabbit-Android.apk">Baixar para Android</a>
       <ol>
         <li>Baixe o APK no celular. É preciso um aparelho de 64 bits.</li>
@@ -401,7 +401,7 @@ footer img { width: 34px; border-radius: 8px; }
         <span class="rotulo">Online</span>
         <h2>Crie a sua sala</h2>
         <p>No menu, em <strong>Jogar</strong>, deixe marcado <strong>Online</strong> e toque em <strong>Jogar</strong>. Entre numa sala da lista ou toque em <strong>Criar sala</strong> e escolha o modo, o mapa, o nome e, se quiser, uma senha.</p>
-        <p>PC e celular jogam juntos, na versão Normal ou Lite, até 8 pessoas, sem criar conta. Monte um grupo no menu e entre com até 3 amigos na mesma sala. Todos precisam da mesma versão (1.64 com 1.64).</p>
+        <p>PC e celular jogam juntos, até 8 pessoas, sem criar conta. Monte um grupo no menu e entre com até 3 amigos na mesma sala. Todos precisam da mesma versão (1.65 com 1.65).</p>
       </div>
       <figure class="quadro entra dir"><img src="img/menu-150.webp" width="1280" height="720" loading="lazy" alt="Menu do jogo, com o coelho no galpão e o botão Jogar"></figure>
     </div>
@@ -474,14 +474,8 @@ footer img { width: 34px; border-radius: 8px; }
 
 <dialog class="escolha" id="escolha" aria-labelledby="escolha-titulo">
   <button class="fechar" type="button" aria-label="Fechar">×</button>
-  <h2 id="escolha-titulo">Qual versão?</h2>
+  <h2 id="escolha-titulo">Baixar para Android</h2>
   <p>As duas jogam juntas, nas mesmas salas.</p>
-  <div class="opcoes" data-so="windows">
-    <div class="opcao"><strong>Normal</strong><p>O visual completo, com sombras, brilho e reflexos. Para PC com placa de vídeo.</p><small>Windows 64 bits, Vulkan · <span id="tam-windows">173 MB</span></small>
-      <a class="botao" href="https://github.com/Athyrson007/project-rabbit/releases/latest/download/ProjectRabbit-Windows.zip">Baixar Normal</a></div>
-    <div class="opcao"><strong>Lite</strong><p>O mesmo jogo com visual mais simples. Para PC fraco, notebook ou se a Normal travar.</p><small>Windows 64 bits · <span id="tam-windows-lite">125 MB</span></small>
-      <a class="botao claro" href="https://github.com/Athyrson007/project-rabbit/releases/latest/download/ProjectRabbit-Lite-Windows.zip">Baixar Lite</a></div>
-  </div>
   <div class="opcoes" data-so="android">
     <div class="opcao"><strong>Normal</strong><p>O visual completo. Para celular bom.</p><small>Android 7 ou mais novo, 64 bits, Vulkan · <span id="tam-android">164 MB</span></small>
       <a class="botao" href="https://github.com/Athyrson007/project-rabbit/releases/latest/download/ProjectRabbit-Android.apk">Baixar Normal</a></div>
@@ -491,7 +485,7 @@ footer img { width: 34px; border-radius: 8px; }
 </dialog>
 
 <script>
-/* ---- baixar: escolhe Normal ou Lite (sem JavaScript, o botão baixa a Normal) */
+/* ---- baixar no Android: escolhe Normal ou Lite (no Windows só há a Normal; sem JavaScript, o botão baixa a Normal) */
 {
   const esc = document.getElementById("escolha");
   document.querySelectorAll("[data-baixar]").forEach(b => b.addEventListener("click", e => {
